@@ -1,16 +1,64 @@
-# React + Vite
+# 📌 Firebase Authentication System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The **Firebase Authentication System** is a secure and user-friendly web application built using **React.js** and **Firebase Authentication**. It provides a complete authentication system including user registration, login, password reset, profile management, and protected routes with real-time authentication state tracking.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+### 🔐 User Registration
+- Sign up using email and password
+- Social login support (Google, Facebook, GitHub)
+- Optional email verification
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🔑 User Login
+- Secure login with email/password
+- Social login support
+- Persistent login sessions
 
-## Expanding the ESLint configuration
+### 🔄 Password Management
+- Reset forgotten password via email
+- Change password while logged in
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🛡 Protected Routes / Dashboard
+- Restrict access to authenticated users only
+- Automatic redirection for unauthorized users
+
+### 👤 User Profile Management
+- Update display name
+- Upload profile picture
+- Manage user account details
+
+### ⚡ Real-Time Authentication
+- Live authentication state tracking
+- UI updates automatically on login/logout
+
+---
+
+## 📚 Use Case
+
+This system can be used in:
+- SaaS applications
+- Admin dashboards
+- E-commerce platforms
+- Any web application requiring secure authentication and access control
+
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** React.js
+- **Backend (Auth):** Firebase Authentication
+- **Database (Optional):** Firebase Firestore / Realtime Database
+- **Middleware:** Firebase SDK for JavaScript
+- **Styling:** Tailwind CSS / Material UI
+- **Deployment:** Firebase Hosting / Vercel
+
+---
+
+## 📁 ScreenShot
+
+
+![img-1](image.png)
+
+![img-2](image-1.png)
